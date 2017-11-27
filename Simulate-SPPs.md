@@ -13,20 +13,20 @@ The system is described by the `SystemStructure.ssd`
 <SystemStructureDescription xmlns="http://www.pmsf.net/xsd/SystemStructureDescriptionDraft" version="Draft20170606" name="ControlledDrivetrain">
     <System name="ControlledDrivetrain">
         <Elements>
-            <Component type="application/x-fmu-sharedlibrary" source="resources/Controller.fmu" name="controller">
+            <Component name="controller" source="resources/Controller.fmu" type="application/x-fmu-sharedlibrary">
                 <Connectors>
                     <Connector name="u_s" kind="input"/>
                     <Connector name="u_m" kind="input"/>
                     <Connector name="y" kind="output"/>
                 </Connectors>
             </Component>
-            <Component type="application/x-fmu-sharedlibrary" source="resources/Drivetrain.fmu" name="drivetrain">
+            <Component name="drivetrain" source="resources/Drivetrain.fmu" type="application/x-fmu-sharedlibrary">
                 <Connectors>
                     <Connector name="tau" kind="input"/>
                     <Connector name="w" kind="output"/>
                 </Connectors>
             </Component>
-            <Component type="application/x-fmu-sharedlibrary" source="resources/Reference.fmu" name="reference">
+            <Component name="reference" source="resources/Reference.fmu" type="application/x-fmu-sharedlibrary">
                 <Connectors>
                     <Connector name="y" kind="output"/>
                 </Connectors>
