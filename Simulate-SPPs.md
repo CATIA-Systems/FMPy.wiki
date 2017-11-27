@@ -39,15 +39,14 @@ The system is described by the `SystemStructure.ssd`
         </Connections>
     </System>
 </SystemStructureDescription>
-
 ```
 
-Type
+On the command line change to a temporary directory and enter
 
 ```shell
 python -m fmpy.ssp.examples.controlled_drivetrain
 ```
 
-on the command line to simulate the [ControlledDrivetrain.ssp](ControlledDrivetrain.ssp) and plot the results.
+to automatically download and simulate the [ControlledDrivetrain.ssp](ControlledDrivetrain.ssp) and plot the results.
 
 ![ControlledDrivetrain Results](ControlledDrivetrain_results.png)
