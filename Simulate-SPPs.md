@@ -1,6 +1,6 @@
 ## Simulate systems of FMUs with SSP `experimental`
 
-FMPy provides experimental support for SSP (System Structure and Parameterization), a standard currently developed as a [Modelica Association Project]((https://www.modelica.org/projects#ssp).
+FMPy provides experimental support for SSP (System Structure and Parameterization), a standard currently developed as a [Modelica Association Project](https://www.modelica.org/projects#ssp).
 
 This example demonstrates how to simulate a system of three FMUs provided as an SSP file. The system consists of the PID_Controller example from the Modelica Standard Library exported as `Reference.fmu`, `Controller.fmu` and `Drivetrain.fmu`
 
