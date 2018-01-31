@@ -21,7 +21,7 @@ the command depending on your permissions. If you want Python 2.7 you can use `p
 If you want a 32-bit Python environment you have to enter `set CONDA_FORCE_32BIT=1` before creating
 the environment. Note that in order to simulate FMUs the Python environment has to match the
 platforms supported by the FMU. I.e. you need a 64-bit Python on Windows to simulate an FMU that
-only supports `win64`.
+only supports `win64`. To activate the environment run `activate py36_64` on Windows or `source activate py36_64` on Linux and macOS and `deactivate` to deactivate it.
 
 **`Alternative 2:` Use an existing Python environment**
 
@@ -39,6 +39,19 @@ python -m pip install dask lxml matplotlib numpy pathlib pyqt pyqtgraph pywin32 
 
 The package `pywin32` is only required on Windows.
 
+### Dependencies
+
+Depending on what you intent to use FMPy for you might only need certain packages.
+
+| Function                  | Required packages                         |
+|---------------------------|-------------------------------------------|
+| Read modelDescription.xml | lxml                                      |
+| Simulate FMUs             | numpy, pathlib, pywin32 (only on Windows) |
+| Plot results              | matplotlib                                |
+| Parallelization example   | dask                                      |
+| Download example FMUs     | requests                                  |
+| Graphical user interface  | pyqt, pyqtgraph                           |
+
 
 ## Clone the repository
 
@@ -54,6 +67,14 @@ to the directory and enter
 ```
 git fetch
 git checkout -b develop origin/develop
+```
+
+## Install FMPy
+
+To install or update FMPy without changing the dependencies of your python environment change to the folder where you cloned FMPy and run
+
+```
+python -m pip install --no-deps .
 ```
 
 ## Create a PyCharm project
