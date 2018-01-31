@@ -74,7 +74,7 @@ git checkout -b develop origin/develop
 To install or update FMPy without changing the dependencies of your python environment change to the folder where you cloned FMPy and run
 
 ```
-python -m pip install --no-deps .
+python -m pip install --upgrade --no-deps .
 ```
 
 ## Create a PyCharm project
