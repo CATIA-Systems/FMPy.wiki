@@ -4,7 +4,7 @@ This tutorial shows step-by-step how to simulate an FMU on a Raspberry Pi. Even 
 
 **Install the dependencies and FMPy:**
 
-```bash
+```
 pi@raspberrypi:~ $ sudo apt-get update
 [...]
 pi@raspberrypi:~ $ sudo apt-get install python-numpy python-lxml python-pathlib python-pip
