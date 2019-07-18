@@ -16,7 +16,7 @@ pi@raspberrypi:~ $ sudo pip install --no-deps fmpy
 **Download, compile and simulate an FMU:**
 
 ```
-pi@raspberrypi:~ $ wget https://trac.fmi-standard.org/export/HEAD/branches/public/Test_FMUs/FMI_2.0/CoSimulation/c-code/MapleSim/2017/CoupledClutches/CoupledClutches.fmu
+pi@raspberrypi:~ $ wget https://github.com/modelica/fmi-cross-check/raw/master/fmus/2.0/cs/c-code/MapleSim/2016.2/CoupledClutches/CoupledClutches.fmu
 [...]
 pi@raspberrypi:~ $ fmpy info CoupledClutches.fmu
 
